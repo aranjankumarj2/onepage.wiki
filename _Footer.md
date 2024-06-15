@@ -1,0 +1,1 @@
+This would be footer of wiki
